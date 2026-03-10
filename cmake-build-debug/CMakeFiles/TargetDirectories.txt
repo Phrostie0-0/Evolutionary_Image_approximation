@@ -1,0 +1,3 @@
+C:/Users/rusya/OneDrive/Рабочий стол/C++/IntroToAI_ASSignment2/cmake-build-debug/CMakeFiles/IntroToAI_ASSignment2.dir
+C:/Users/rusya/OneDrive/Рабочий стол/C++/IntroToAI_ASSignment2/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/rusya/OneDrive/Рабочий стол/C++/IntroToAI_ASSignment2/cmake-build-debug/CMakeFiles/rebuild_cache.dir
